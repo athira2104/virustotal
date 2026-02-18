@@ -1,0 +1,8 @@
+psutil
+pystray
+Pillow
+screeninfo
+requests
+reportlab
+fpdf
+yara-python
